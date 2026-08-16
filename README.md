@@ -2,7 +2,7 @@
 
 Fitur pencarian anime pakai AniList GraphQL API. Vue 3 + Composition API + TypeScript + Tailwind CSS, dengan mock authentication & protected routes.
 
-> Dokumentasi lengkap (arsitektur, histori keputusan teknis, jawaban Pertanyaan Tambahan) ada di [`DOCUMENTATION.md`](./DOCUMENTATION.md). File ini cuma buat cara jalanin project-nya.
+> Dokumentasi lengkap (arsitektur, histori keputusan teknis) ada di [`DOCUMENTATION.md`](./DOCUMENTATION.md). Jawaban Pertanyaan Tambahan BAB 4 ada di [`docs/bab4-pertanyaan-tambahan.md`](./docs/bab4-pertanyaan-tambahan.md). File ini cuma buat cara jalanin project-nya.
 
 ## Requirement
 
